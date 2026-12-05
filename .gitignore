@@ -1,0 +1,9 @@
+﻿.worktrees/
+.superpowers/sdd/
+.superpowers/
+dist/
+tmp/
+*.user
+*.suo
+.env
+.env.*

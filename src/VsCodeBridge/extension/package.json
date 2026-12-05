@@ -1,0 +1,16 @@
+{
+  "name": "codex-profiles-bridge",
+  "displayName": "Codex Profiles",
+  "description": "Restarts the extension host in the selected Codex profile window.",
+  "publisher": "codex-profiles",
+  "version": "1.0.1",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other"],
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "extensionKind": ["ui"],
+  "capabilities": {
+    "untrustedWorkspaces": { "supported": true },
+    "virtualWorkspaces": true
+  }
+}
